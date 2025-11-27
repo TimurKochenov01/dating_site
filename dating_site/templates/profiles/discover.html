@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+
+{% block title %}Поиск - Dating Platform{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-md-8 mx-auto">
+        <h2 class="mb-4">Найди своих партнеров</h2>
+        
+        <div class="card profile-card mb-4">
+            <div class="card-body text-center">
+                <img src="https://via.placeholder.com/300x300" class="rounded-circle main-photo mb-3" alt="Profile">
+                <h4>Анна, 25</h4>
+                <p class="text-muted">Москва</p>
+                <p>Люблю путешествия, фотографию и йогу. Ищу серьезные отношения.</p>
+                
+                <div class="hobbies mb-3">
+                    <span class="badge bg-light text-dark me-1">Путешествия</span>
+                    <span class="badge bg-light text-dark me-1">Фотография</span>
+                    <span class="badge bg-light text-dark me-1">Йога</span>
+                </div>
+                
+                <div class="btn-group mt-3">
+                    <button class="btn dislike-btn btn-lg text-white me-2">
+                        <i class="fas fa-times"></i> Дизлайк
+                    </button>
+                    <button class="btn like-btn btn-lg text-white">
+                        <i class="fas fa-heart"></i> Лайк
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center">
+            <small class="text-muted">Для реального поиска войдите в систему и используйте API</small>
+        </div>
+    </div>
+</div>
+{% endblock %}

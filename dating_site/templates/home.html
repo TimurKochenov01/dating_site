@@ -1,0 +1,70 @@
+{% extends 'base.html' %}
+
+{% block title %}Главная - Dating Platform{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-md-8 mx-auto text-center">
+        <h1 class="mb-4">Добро пожаловать на платформу знакомств</h1>
+        <p class="lead">Найди своих идеальных партнеров по интересам</p>
+        
+        <div class="row mt-5">
+            <div class="col-md-4 mb-3">
+                <div class="card profile-card">
+                    <div class="card-body">
+                        <i class="fas fa-search fa-3x text-primary mb-3"></i>
+                        <h5>Поиск партнеров</h5>
+                        <p>Найди людей по интересам и критериям</p>
+                        <a href="{% url 'discover' %}" class="btn btn-primary">Начать поиск</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-3">
+                <div class="card profile-card">
+                    <div class="card-body">
+                        <i class="fas fa-heart fa-3x text-danger mb-3"></i>
+                        <h5>Мои мэтчи</h5>
+                        <p>Посмотрите взаимные симпатии</p>
+                        <a href="{% url 'matches' %}" class="btn btn-outline-danger">Смотреть мэтчи</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-3">
+                <div class="card profile-card">
+                    <div class="card-body">
+                        <i class="fas fa-user fa-3x text-success mb-3"></i>
+                        <h5>Мой профиль</h5>
+                        <p>Управляйте своим профилем</p>
+                        <a href="{% url 'profile' %}" class="btn btn-outline-success">Мой профиль</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row mt-5">
+            <div class="col-md-6">
+                <div class="card">
+                    <div class="card-body">
+                        <h4>API Документация</h4>
+                        <p>Полная документация по API доступна в Swagger</p>
+                        <a href="/swagger/" class="btn btn-outline-primary" target="_blank">
+                            <i class="fas fa-book"></i> OpenAPI Docs
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card">
+                    <div class="card-body">
+                        <h4>Администрация</h4>
+                        <p>Управление пользователями и данными</p>
+                        <a href="/admin/" class="btn btn-outline-secondary">
+                            <i class="fas fa-cog"></i> Админ панель
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

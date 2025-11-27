@@ -1,0 +1,57 @@
+{% extends 'base.html' %}
+
+{% block title %}Мэтчи - Dating Platform{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-md-8 mx-auto">
+        <h2 class="mb-4">Пример мэтчей</h2>
+        
+        <div class="row">
+            <div class="col-md-6 mb-4">
+                <div class="card profile-card">
+                    <div class="card-body text-center">
+                        <img src="https://via.placeholder.com/150x150" class="rounded-circle mb-3" alt="Match">
+                        <h5>Мария, 24</h5>
+                        <p class="text-muted">Санкт-Петербург</p>
+                        <p>Любит искусство и путешествия</p>
+                        <div class="hobbies mb-3">
+                            <span class="badge bg-light text-dark me-1">Искусство</span>
+                            <span class="badge bg-light text-dark me-1">Путешествия</span>
+                        </div>
+                        <button class="btn btn-outline-primary btn-sm">
+                            <i class="fas fa-envelope"></i> Написать
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-6 mb-4">
+                <div class="card profile-card">
+                    <div class="card-body text-center">
+                        <img src="https://via.placeholder.com/150x150" class="rounded-circle mb-3" alt="Match">
+                        <h5>Екатерина, 27</h5>
+                        <p class="text-muted">Москва</p>
+                        <p>Увлекается спортом и кулинарией</p>
+                        <div class="hobbies mb-3">
+                            <span class="badge bg-light text-dark me-1">Спорт</span>
+                            <span class="badge bg-light text-dark me-1">Кулинария</span>
+                        </div>
+                        <button class="btn btn-outline-primary btn-sm">
+                            <i class="fas fa-envelope"></i> Написать
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="text-center mt-4">
+            <p class="text-muted">Это пример взаимных симпатий</p>
+            <small class="text-muted">
+                Для реальной работы с мэтчами используйте API: 
+                <code>GET /api/matches/</code>
+            </small>
+        </div>
+    </div>
+</div>
+{% endblock %}
